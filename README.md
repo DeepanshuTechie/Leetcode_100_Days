@@ -117,6 +117,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0050-powx-n](https://github.com/DeepanshuTechie/Leetcode_100_Days/tree/master/0050-powx-n) |
 | [0066-plus-one](https://github.com/DeepanshuTechie/Leetcode_100_Days/tree/master/0066-plus-one) |
 | [0070-climbing-stairs](https://github.com/DeepanshuTechie/Leetcode_100_Days/tree/master/0070-climbing-stairs) |
+| [0263-ugly-number](https://github.com/DeepanshuTechie/Leetcode_100_Days/tree/master/0263-ugly-number) |
 | [0292-nim-game](https://github.com/DeepanshuTechie/Leetcode_100_Days/tree/master/0292-nim-game) |
 | [1025-divisor-game](https://github.com/DeepanshuTechie/Leetcode_100_Days/tree/master/1025-divisor-game) |
 | [2396-strictly-palindromic-number](https://github.com/DeepanshuTechie/Leetcode_100_Days/tree/master/2396-strictly-palindromic-number) |
