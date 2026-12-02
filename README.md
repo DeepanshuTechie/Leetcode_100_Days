@@ -19,6 +19,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0054-spiral-matrix](https://github.com/DeepanshuTechie/Leetcode_100_Days/tree/master/0054-spiral-matrix) |
 | [0066-plus-one](https://github.com/DeepanshuTechie/Leetcode_100_Days/tree/master/0066-plus-one) |
 | [0075-sort-colors](https://github.com/DeepanshuTechie/Leetcode_100_Days/tree/master/0075-sort-colors) |
+| [0078-subsets](https://github.com/DeepanshuTechie/Leetcode_100_Days/tree/master/0078-subsets) |
 | [0088-merge-sorted-array](https://github.com/DeepanshuTechie/Leetcode_100_Days/tree/master/0088-merge-sorted-array) |
 | [0128-longest-consecutive-sequence](https://github.com/DeepanshuTechie/Leetcode_100_Days/tree/master/0128-longest-consecutive-sequence) |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/DeepanshuTechie/Leetcode_100_Days/tree/master/0167-two-sum-ii-input-array-is-sorted) |
@@ -85,6 +86,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Bit Manipulation
 |  |
 | ------- |
+| [0078-subsets](https://github.com/DeepanshuTechie/Leetcode_100_Days/tree/master/0078-subsets) |
 | [0645-set-mismatch](https://github.com/DeepanshuTechie/Leetcode_100_Days/tree/master/0645-set-mismatch) |
 ## Union-Find
 |  |
@@ -284,6 +286,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0040-combination-sum-ii](https://github.com/DeepanshuTechie/Leetcode_100_Days/tree/master/0040-combination-sum-ii) |
+| [0078-subsets](https://github.com/DeepanshuTechie/Leetcode_100_Days/tree/master/0078-subsets) |
 ## Trie
 |  |
 | ------- |
