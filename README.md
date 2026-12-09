@@ -19,6 +19,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0046-permutations](https://github.com/DeepanshuTechie/Leetcode_100_Days/tree/master/0046-permutations) |
 | [0049-group-anagrams](https://github.com/DeepanshuTechie/Leetcode_100_Days/tree/master/0049-group-anagrams) |
 | [0054-spiral-matrix](https://github.com/DeepanshuTechie/Leetcode_100_Days/tree/master/0054-spiral-matrix) |
+| [0055-jump-game](https://github.com/DeepanshuTechie/Leetcode_100_Days/tree/master/0055-jump-game) |
 | [0066-plus-one](https://github.com/DeepanshuTechie/Leetcode_100_Days/tree/master/0066-plus-one) |
 | [0075-sort-colors](https://github.com/DeepanshuTechie/Leetcode_100_Days/tree/master/0075-sort-colors) |
 | [0078-subsets](https://github.com/DeepanshuTechie/Leetcode_100_Days/tree/master/0078-subsets) |
@@ -168,6 +169,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0005-longest-palindromic-substring](https://github.com/DeepanshuTechie/Leetcode_100_Days/tree/master/0005-longest-palindromic-substring) |
 | [0032-longest-valid-parentheses](https://github.com/DeepanshuTechie/Leetcode_100_Days/tree/master/0032-longest-valid-parentheses) |
 | [0042-trapping-rain-water](https://github.com/DeepanshuTechie/Leetcode_100_Days/tree/master/0042-trapping-rain-water) |
+| [0055-jump-game](https://github.com/DeepanshuTechie/Leetcode_100_Days/tree/master/0055-jump-game) |
 | [0070-climbing-stairs](https://github.com/DeepanshuTechie/Leetcode_100_Days/tree/master/0070-climbing-stairs) |
 | [1025-divisor-game](https://github.com/DeepanshuTechie/Leetcode_100_Days/tree/master/1025-divisor-game) |
 ## Brainteaser
@@ -185,6 +187,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0011-container-with-most-water](https://github.com/DeepanshuTechie/Leetcode_100_Days/tree/master/0011-container-with-most-water) |
+| [0055-jump-game](https://github.com/DeepanshuTechie/Leetcode_100_Days/tree/master/0055-jump-game) |
 | [0680-valid-palindrome-ii](https://github.com/DeepanshuTechie/Leetcode_100_Days/tree/master/0680-valid-palindrome-ii) |
 | [2144-minimum-cost-of-buying-candies-with-discount](https://github.com/DeepanshuTechie/Leetcode_100_Days/tree/master/2144-minimum-cost-of-buying-candies-with-discount) |
 ## Sliding Window
