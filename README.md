@@ -50,6 +50,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0128-longest-consecutive-sequence](https://github.com/DeepanshuTechie/Leetcode_100_Days/tree/master/0128-longest-consecutive-sequence) |
 | [0160-intersection-of-two-linked-lists](https://github.com/DeepanshuTechie/Leetcode_100_Days/tree/master/0160-intersection-of-two-linked-lists) |
 | [0169-majority-element](https://github.com/DeepanshuTechie/Leetcode_100_Days/tree/master/0169-majority-element) |
+| [0242-valid-anagram](https://github.com/DeepanshuTechie/Leetcode_100_Days/tree/master/0242-valid-anagram) |
 | [0448-find-all-numbers-disappeared-in-an-array](https://github.com/DeepanshuTechie/Leetcode_100_Days/tree/master/0448-find-all-numbers-disappeared-in-an-array) |
 | [0560-subarray-sum-equals-k](https://github.com/DeepanshuTechie/Leetcode_100_Days/tree/master/0560-subarray-sum-equals-k) |
 | [0645-set-mismatch](https://github.com/DeepanshuTechie/Leetcode_100_Days/tree/master/0645-set-mismatch) |
@@ -64,6 +65,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0049-group-anagrams](https://github.com/DeepanshuTechie/Leetcode_100_Days/tree/master/0049-group-anagrams) |
 | [0058-length-of-last-word](https://github.com/DeepanshuTechie/Leetcode_100_Days/tree/master/0058-length-of-last-word) |
 | [0125-valid-palindrome](https://github.com/DeepanshuTechie/Leetcode_100_Days/tree/master/0125-valid-palindrome) |
+| [0242-valid-anagram](https://github.com/DeepanshuTechie/Leetcode_100_Days/tree/master/0242-valid-anagram) |
 | [0680-valid-palindrome-ii](https://github.com/DeepanshuTechie/Leetcode_100_Days/tree/master/0680-valid-palindrome-ii) |
 ## Sorting
 |  |
@@ -74,6 +76,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0088-merge-sorted-array](https://github.com/DeepanshuTechie/Leetcode_100_Days/tree/master/0088-merge-sorted-array) |
 | [0169-majority-element](https://github.com/DeepanshuTechie/Leetcode_100_Days/tree/master/0169-majority-element) |
 | [0215-kth-largest-element-in-an-array](https://github.com/DeepanshuTechie/Leetcode_100_Days/tree/master/0215-kth-largest-element-in-an-array) |
+| [0242-valid-anagram](https://github.com/DeepanshuTechie/Leetcode_100_Days/tree/master/0242-valid-anagram) |
 | [0645-set-mismatch](https://github.com/DeepanshuTechie/Leetcode_100_Days/tree/master/0645-set-mismatch) |
 | [2144-minimum-cost-of-buying-candies-with-discount](https://github.com/DeepanshuTechie/Leetcode_100_Days/tree/master/2144-minimum-cost-of-buying-candies-with-discount) |
 ## Divide and Conquer
