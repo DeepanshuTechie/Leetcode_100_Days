@@ -102,6 +102,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0032-longest-valid-parentheses](https://github.com/DeepanshuTechie/Leetcode_100_Days/tree/master/0032-longest-valid-parentheses) |
 | [0042-trapping-rain-water](https://github.com/DeepanshuTechie/Leetcode_100_Days/tree/master/0042-trapping-rain-water) |
 | [0094-binary-tree-inorder-traversal](https://github.com/DeepanshuTechie/Leetcode_100_Days/tree/master/0094-binary-tree-inorder-traversal) |
+| [0232-implement-queue-using-stacks](https://github.com/DeepanshuTechie/Leetcode_100_Days/tree/master/0232-implement-queue-using-stacks) |
 | [0503-next-greater-element-ii](https://github.com/DeepanshuTechie/Leetcode_100_Days/tree/master/0503-next-greater-element-ii) |
 | [0739-daily-temperatures](https://github.com/DeepanshuTechie/Leetcode_100_Days/tree/master/0739-daily-temperatures) |
 | [0901-online-stock-span](https://github.com/DeepanshuTechie/Leetcode_100_Days/tree/master/0901-online-stock-span) |
@@ -266,6 +267,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Queue
 |  |
 | ------- |
+| [0232-implement-queue-using-stacks](https://github.com/DeepanshuTechie/Leetcode_100_Days/tree/master/0232-implement-queue-using-stacks) |
 | [0239-sliding-window-maximum](https://github.com/DeepanshuTechie/Leetcode_100_Days/tree/master/0239-sliding-window-maximum) |
 ## Heap (Priority Queue)
 |  |
@@ -350,6 +352,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Design
 |  |
 | ------- |
+| [0232-implement-queue-using-stacks](https://github.com/DeepanshuTechie/Leetcode_100_Days/tree/master/0232-implement-queue-using-stacks) |
 | [0901-online-stock-span](https://github.com/DeepanshuTechie/Leetcode_100_Days/tree/master/0901-online-stock-span) |
 ## Data Stream
 |  |
