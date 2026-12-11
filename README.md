@@ -52,6 +52,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0160-intersection-of-two-linked-lists](https://github.com/DeepanshuTechie/Leetcode_100_Days/tree/master/0160-intersection-of-two-linked-lists) |
 | [0169-majority-element](https://github.com/DeepanshuTechie/Leetcode_100_Days/tree/master/0169-majority-element) |
 | [0242-valid-anagram](https://github.com/DeepanshuTechie/Leetcode_100_Days/tree/master/0242-valid-anagram) |
+| [0389-find-the-difference](https://github.com/DeepanshuTechie/Leetcode_100_Days/tree/master/0389-find-the-difference) |
 | [0448-find-all-numbers-disappeared-in-an-array](https://github.com/DeepanshuTechie/Leetcode_100_Days/tree/master/0448-find-all-numbers-disappeared-in-an-array) |
 | [0560-subarray-sum-equals-k](https://github.com/DeepanshuTechie/Leetcode_100_Days/tree/master/0560-subarray-sum-equals-k) |
 | [0645-set-mismatch](https://github.com/DeepanshuTechie/Leetcode_100_Days/tree/master/0645-set-mismatch) |
@@ -67,6 +68,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0058-length-of-last-word](https://github.com/DeepanshuTechie/Leetcode_100_Days/tree/master/0058-length-of-last-word) |
 | [0125-valid-palindrome](https://github.com/DeepanshuTechie/Leetcode_100_Days/tree/master/0125-valid-palindrome) |
 | [0242-valid-anagram](https://github.com/DeepanshuTechie/Leetcode_100_Days/tree/master/0242-valid-anagram) |
+| [0389-find-the-difference](https://github.com/DeepanshuTechie/Leetcode_100_Days/tree/master/0389-find-the-difference) |
 | [0412-fizz-buzz](https://github.com/DeepanshuTechie/Leetcode_100_Days/tree/master/0412-fizz-buzz) |
 | [0680-valid-palindrome-ii](https://github.com/DeepanshuTechie/Leetcode_100_Days/tree/master/0680-valid-palindrome-ii) |
 ## Sorting
@@ -79,6 +81,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0169-majority-element](https://github.com/DeepanshuTechie/Leetcode_100_Days/tree/master/0169-majority-element) |
 | [0215-kth-largest-element-in-an-array](https://github.com/DeepanshuTechie/Leetcode_100_Days/tree/master/0215-kth-largest-element-in-an-array) |
 | [0242-valid-anagram](https://github.com/DeepanshuTechie/Leetcode_100_Days/tree/master/0242-valid-anagram) |
+| [0389-find-the-difference](https://github.com/DeepanshuTechie/Leetcode_100_Days/tree/master/0389-find-the-difference) |
 | [0414-third-maximum-number](https://github.com/DeepanshuTechie/Leetcode_100_Days/tree/master/0414-third-maximum-number) |
 | [0645-set-mismatch](https://github.com/DeepanshuTechie/Leetcode_100_Days/tree/master/0645-set-mismatch) |
 | [2144-minimum-cost-of-buying-candies-with-discount](https://github.com/DeepanshuTechie/Leetcode_100_Days/tree/master/2144-minimum-cost-of-buying-candies-with-discount) |
@@ -96,6 +99,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0078-subsets](https://github.com/DeepanshuTechie/Leetcode_100_Days/tree/master/0078-subsets) |
+| [0389-find-the-difference](https://github.com/DeepanshuTechie/Leetcode_100_Days/tree/master/0389-find-the-difference) |
 | [0645-set-mismatch](https://github.com/DeepanshuTechie/Leetcode_100_Days/tree/master/0645-set-mismatch) |
 ## Union-Find
 |  |
