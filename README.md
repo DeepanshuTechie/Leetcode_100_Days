@@ -33,6 +33,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0239-sliding-window-maximum](https://github.com/DeepanshuTechie/Leetcode_100_Days/tree/master/0239-sliding-window-maximum) |
 | [0283-move-zeroes](https://github.com/DeepanshuTechie/Leetcode_100_Days/tree/master/0283-move-zeroes) |
 | [0414-third-maximum-number](https://github.com/DeepanshuTechie/Leetcode_100_Days/tree/master/0414-third-maximum-number) |
+| [0442-find-all-duplicates-in-an-array](https://github.com/DeepanshuTechie/Leetcode_100_Days/tree/master/0442-find-all-duplicates-in-an-array) |
 | [0448-find-all-numbers-disappeared-in-an-array](https://github.com/DeepanshuTechie/Leetcode_100_Days/tree/master/0448-find-all-numbers-disappeared-in-an-array) |
 | [0485-max-consecutive-ones](https://github.com/DeepanshuTechie/Leetcode_100_Days/tree/master/0485-max-consecutive-ones) |
 | [0503-next-greater-element-ii](https://github.com/DeepanshuTechie/Leetcode_100_Days/tree/master/0503-next-greater-element-ii) |
@@ -54,6 +55,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0169-majority-element](https://github.com/DeepanshuTechie/Leetcode_100_Days/tree/master/0169-majority-element) |
 | [0242-valid-anagram](https://github.com/DeepanshuTechie/Leetcode_100_Days/tree/master/0242-valid-anagram) |
 | [0389-find-the-difference](https://github.com/DeepanshuTechie/Leetcode_100_Days/tree/master/0389-find-the-difference) |
+| [0442-find-all-duplicates-in-an-array](https://github.com/DeepanshuTechie/Leetcode_100_Days/tree/master/0442-find-all-duplicates-in-an-array) |
 | [0448-find-all-numbers-disappeared-in-an-array](https://github.com/DeepanshuTechie/Leetcode_100_Days/tree/master/0448-find-all-numbers-disappeared-in-an-array) |
 | [0560-subarray-sum-equals-k](https://github.com/DeepanshuTechie/Leetcode_100_Days/tree/master/0560-subarray-sum-equals-k) |
 | [0645-set-mismatch](https://github.com/DeepanshuTechie/Leetcode_100_Days/tree/master/0645-set-mismatch) |
@@ -84,6 +86,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0242-valid-anagram](https://github.com/DeepanshuTechie/Leetcode_100_Days/tree/master/0242-valid-anagram) |
 | [0389-find-the-difference](https://github.com/DeepanshuTechie/Leetcode_100_Days/tree/master/0389-find-the-difference) |
 | [0414-third-maximum-number](https://github.com/DeepanshuTechie/Leetcode_100_Days/tree/master/0414-third-maximum-number) |
+| [0442-find-all-duplicates-in-an-array](https://github.com/DeepanshuTechie/Leetcode_100_Days/tree/master/0442-find-all-duplicates-in-an-array) |
 | [0645-set-mismatch](https://github.com/DeepanshuTechie/Leetcode_100_Days/tree/master/0645-set-mismatch) |
 | [2144-minimum-cost-of-buying-candies-with-discount](https://github.com/DeepanshuTechie/Leetcode_100_Days/tree/master/2144-minimum-cost-of-buying-candies-with-discount) |
 ## Divide and Conquer
